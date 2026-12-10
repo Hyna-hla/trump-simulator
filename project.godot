@@ -1,0 +1,37 @@
+﻿; Engine configuration file.
+; Generated for Godot 4.7 Forward+ (Vulkan)
+
+config_version=5
+
+[application]
+
+config/name="川普模拟器：迈向超人之路"
+config/description="从白宫出发迈向演讲台麦克风的 3D 生存进化模拟器：闪避暗杀、赚取竞选超人基金、点亮天赋树，最终进化为硬刚机甲与外星舰队的氪星超人！"
+run/main_scene="res://scenes/main.tscn"
+config/features=PackedStringArray("4.7", "Forward Plus")
+
+[autoload]
+
+GameData="*res://scripts/game_data.gd"
+AudioMgr="*res://scripts/audio_mgr.gd"
+
+[display]
+
+window/size/viewport_width=1920
+window/size/viewport_height=1080
+window/size/mode=2
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+
+[physics]
+
+common/physics_ticks_per_second=60
+3d/physics_engine="Jolt Physics"
+
+[rendering]
+
+lights_and_shadows/directional_shadow/size=4096
+lights_and_shadows/directional_shadow/soft_shadow_filter_quality=3
+anti_aliasing/quality/msaa_3d=2
+anti_aliasing/quality/screen_space_aa=1
+textures/default_filters/anisotropic_filtering_level=4

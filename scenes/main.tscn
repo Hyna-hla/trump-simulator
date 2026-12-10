@@ -1,0 +1,14 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/main.gd" id="1_sugp2"]
+[ext_resource type="Script" path="res://scripts/world_director.gd" id="2_jyhfs"]
+[ext_resource type="Script" path="res://scripts/ui_hud_and_tree.gd" id="3_tbgi4"]
+
+[node name="Main" type="Node3D" unique_id=1027620815]
+script = ExtResource("1_sugp2")
+
+[node name="WorldDirector" type="Node3D" parent="." unique_id=1469382503]
+script = ExtResource("2_jyhfs")
+
+[node name="GameUI" type="CanvasLayer" parent="." unique_id=2013957547]
+script = ExtResource("3_tbgi4")

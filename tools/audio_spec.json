@@ -1,0 +1,17 @@
+{
+  "sounds": [
+    {"name": "coin", "sound": "coin/chip"},
+    {"name": "jackpot", "want": "a bright marimba reward figure", "voice": "marimba", "seed": 2},
+    {"name": "dodge", "sound": "whoosh/fast"},
+    {"name": "graze_shutter", "sound": "camera/shutter"},
+    {"name": "gunshot", "sound": "explosion/near"},
+    {"name": "explosion", "sound": "explosion/big"},
+    {"name": "hurt", "sound": "impact/car"},
+    {"name": "ricochet", "sound": "shine/blade"},
+    {"name": "shockwave", "sound": "logo/bag"},
+    {"name": "laser_fire", "sound": "laser/pulse"},
+    {"name": "ui_click", "sound": "keyboard/mechanical"},
+    {"name": "ui_upgrade", "sound": "success/shutter"},
+    {"name": "rally_bed", "sound": "bed/playful", "dur": 16, "loop": true}
+  ]
+}
